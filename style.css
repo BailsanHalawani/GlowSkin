@@ -1,14 +1,13 @@
-/* 1. إعدادات عامة للموقع */
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #fffaf0; /* لون بيج ناعم يبرز المنتجات */
+    background-color: #fffaf0;
     color: #333;
     line-height: 1.6;
 }
 
-/* 2. الهيدر والتنقل (ثابت لجميع الصفحات) */
 header {
     background-color: #4a4a4a;
     color: white;
@@ -27,10 +26,11 @@ nav ul {
     list-style: none;
     padding: 0;
     margin-top: 15px;
+    display: flex;
+    justify-content: center;
 }
 
 nav ul li {
-    display: inline;
     margin: 0 20px;
 }
 
@@ -46,15 +46,13 @@ nav ul li a:hover {
     color: #d4a373;
 }
 
-/* 3. تنسيق المحتوى الرئيسي */
 main {
     padding: 40px 20px;
     max-width: 1100px;
     margin: auto;
-    min-height: 70vh; /* لضمان بقاء الفوتر في الأسفل */
+    min-height: 70vh;
 }
 
-/* 4. الصفحة الرئيسية (Hero Section) */
 #home-hero {
     text-align: center;
     padding: 80px 20px;
@@ -75,7 +73,6 @@ main {
     margin: 20px auto;
 }
 
-/* 5. صفحة المنتجات (Grid System) */
 .product-grid {
     display: flex;
     justify-content: center;
@@ -122,14 +119,13 @@ main {
     margin: 15px 0;
 }
 
-/* 6. الأزرار */
 .btn, button {
     background-color: #d4a373;
     color: white;
     border: none;
     padding: 12px 25px;
     cursor: pointer;
-    border-radius: 50px; /* تصميم دائري عصري */
+    border-radius: 50px;
     font-size: 1rem;
     font-weight: bold;
     transition: 0.3s;
@@ -142,7 +138,6 @@ main {
     transform: scale(1.05);
 }
 
-/* 7. الفوتر */
 footer {
     background-color: #4a4a4a;
     color: white;
@@ -150,14 +145,15 @@ footer {
     padding: 30px 0;
     margin-top: 60px;
 }
-/* هذا الكود سيعمل فقط عندما تكون الشاشة صغيرة (مثل الجوال) */
+
 @media (max-width: 600px) {
-    h1 {
-        font-size: 24px; /* تصغير حجم العنوان ليناسب الجوال */
+    header h1 {
+        font-size: 24px;
     }
     
     nav ul {
-        flex-direction: column; /* جعل القائمة تحت بعضها بدلاً من جنب بعض */
+        flex-direction: column;
+        align-items: center;
         padding: 0;
     }
 
@@ -166,6 +162,14 @@ footer {
     }
 
     main {
-        padding: 20px; /* تقليل المسافات الجانبية */
+        padding: 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .product-card {
+        width: 100%;
     }
 }
