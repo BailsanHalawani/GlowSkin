@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Glow Skin | تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Glow Skin</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="quiz.html">اختبر بشرتك</a></li>
+                <li><a href="contac.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-info">
+            <h2>تواصل معنا</h2>
+            <p>نحن سعداء بخدمتك والإجابة على جميع استفساراتك حول منتجات العناية بالبشرة[cite: 46].</p>
+            
+            <div class="social-links">
+                <p><strong>Instagram:</strong> @GlowSkin [cite: 49]</p>
+                <p><strong>Snapchat:</strong> GlowSkin [cite: 50]</p>
+                <p><strong>TikTok:</strong> @GlowSkin [cite: 51]</p>
+                <p><strong>WhatsApp:</strong> 05XXXXXXXX [cite: 52]</p>
+            </div>
+        </section>
+
+        <section class="contact-form">
+            <h3>أرسلي لنا رسالة</h3>
+            <form id="contactForm">
+                <input type="text" id="userName" placeholder="الاسم الكامل" required><br><br>
+                <input type="email" id="userEmail" placeholder="البريد الإلكتروني" required><br><br>
+                <textarea id="userMessage" placeholder="كيف يمكننا مساعدتك؟" rows="5"></textarea><br><br>
+                <button type="button" onclick="validateContact()">إرسال</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>تابعينا للحصول على نصائح يومية وعروض حصرية [cite: 53]</p>
+    </footer>
+
+    <script>
+        function validateContact() {
+    // الحصول على القيم من المدخلات
+    const name = document.getElementById('userName').value.trim();
+    const email = document.getElementById('userEmail').value.trim();
+    const message = document.getElementById('userMessage').value.trim();
+
+    // التحقق من تعبئة الحقول الأساسية
+    if (name === "" || email === "") {
+        alert("يرجى إدخال الاسم والبريد الإلكتروني.");
+        return;
+    }
+
+    // التحقق من صيغة البريد الإلكتروني بشكل بسيط
+    if (!email.includes("@") || !email.includes(".")) {
+        alert("يرجى إدخال بريد إلكتروني صحيح.");
+        return;
+    }
+
+    // إذا كانت البيانات مكتملة
+    if (message === "") {
+        alert("سيكون من الأفضل إضافة رسالة لنتمكن من مساعدتك بشكل أدق!");
+    } else {
+        // رسالة نجاح (في الواقع هنا يتم إرسال البيانات للسيرفر)
+        alert("شكراً لكِ يا " + name + "! تم استلام رسالتك بنجاح وسنتواصل معكِ قريباً.");
+        
+        // إعادة تعيين النموذج بعد الإرسال
+        document.getElementById('contactForm').reset();
+    }
+}
+    </script>
+</body>
+</html>

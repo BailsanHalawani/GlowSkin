@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Glow Skin | منتجاتنا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 id="logo">Glow Skin</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="quiz.html">اختبر بشرتك</a></li>
+                <li><a href="contac.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2 id="productsTitle">منتجاتنا المختارة</h2>
+
+        <p id="productsText">
+            اختاري المنتج المناسب لبشرتك من مجموعتنا المختارة بعناية.
+        </p>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <h3>غسول جل منظف للوجه</h3>
+                <p>مناسب للبشرة الدهنية والمختلطة</p>
+                <span class="price">75 ر.س</span>
+                <button onclick="addToCart('غسول جل منظف للوجه')">أضف إلى السلة</button>
+            </div>
+
+            <div class="product-card">
+                <h3>تونر مهدئ بماء الورد</h3>
+                <p>يساعد على تهدئة البشرة وتنظيف المسام</p>
+                <span class="price">65 ر.س</span>
+                <button onclick="addToCart('تونر مهدئ بماء الورد')">أضف إلى السلة</button>
+            </div>
+
+            <div class="product-card">
+                <h3>سيروم فيتامين C</h3>
+                <p>يمنح البشرة إشراقة ويوحد اللون</p>
+                <span class="price">120 ر.س</span>
+                <button onclick="addToCart('سيروم فيتامين C')">أضف إلى السلة</button>
+            </div>
+
+            <div class="product-card">
+                <h3>كريم ترطيب عميق</h3>
+                <p>مناسب للبشرة الجافة والحساسة</p>
+                <span class="price">90 ر.س</span>
+                <button onclick="addToCart('كريم ترطيب عميق')">أضف إلى السلة</button>
+            </div>
+
+        </div>
+
+        <br>
+
+        <button id="offerBtn">عرض رسالة العرض</button>
+
+    </main>
+
+    <script>
+        // التفاعل الأول: تغيير لون اسم الموقع
+        document.getElementById("logo").onclick = function () {
+            this.style.color = "#d4a373";
+        };
+
+        // التفاعل الثاني: تغيير لون عنوان المنتجات
+        document.getElementById("productsTitle").onclick = function () {
+            this.style.color = "#bc8a5f";
+        };
+
+        // التفاعل الثالث: تكبير النص عند مرور الماوس
+        document.getElementById("productsText").onmouseover = function () {
+            this.style.fontSize = "22px";
+        };
+
+        document.getElementById("productsText").onmouseout = function () {
+            this.style.fontSize = "16px";
+        };
+
+        // التفاعل الرابع: تنبيه عند إضافة المنتج للسلة
+        function addToCart(productName) {
+            alert("تمت إضافة " + productName + " إلى السلة بنجاح 🛍️");
+        }
+
+        // التفاعل الخامس: تغيير نص زر العرض
+        document.getElementById("offerBtn").onclick = function () {
+            this.innerHTML = "تابعينا للحصول على عروض Glow Skin 💖";
+        };
+    </script>
+
+</body>
+
+</html>
